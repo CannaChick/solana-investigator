@@ -1,0 +1,14 @@
+﻿config.yaml
+*.session
+.env
+secrets.yaml
+__pycache__/
+*.pyc
+venv/
+data/
+logs/
+*.log
+*.db
+reports/*.pdf
+backups/
+cache/

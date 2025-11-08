@@ -1,0 +1,15 @@
+﻿twitter:
+  api_key: 'YOUR_TWITTER_API_KEY'
+  api_secret: 'YOUR_TWITTER_API_SECRET'
+  bearer_token: 'YOUR_TWITTER_BEARER_TOKEN'
+
+telegram:
+  bot:
+    bot_token: 'YOUR_TELEGRAM_BOT_TOKEN'
+    chat_id: 'YOUR_TELEGRAM_CHAT_ID'
+  mtproto:
+    api_id: YOUR_API_ID
+    api_hash: 'YOUR_API_HASH'
+
+solana:
+  rpc_url: 'https://api.mainnet-beta.solana.com'
