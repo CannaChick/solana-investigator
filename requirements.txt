@@ -1,0 +1,43 @@
+﻿# Solana Investigation Toolkit - Python Dependencies
+
+# Telegram
+telethon>=1.34.0
+python-telegram-bot>=20.7
+
+# Twitter/X
+tweepy>=4.14.0
+
+# Solana
+solana>=0.30.0
+solders>=0.18.0
+
+# Core utilities
+requests>=2.31.0
+aiohttp>=3.9.0
+pyyaml>=6.0
+
+# Data processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Visualization
+matplotlib>=3.7.0
+networkx>=3.1
+
+# Reporting
+reportlab>=4.0.0
+Pillow>=10.0.0
+
+# Database
+sqlalchemy>=2.0.0
+
+# Machine Learning (for scam detection)
+scikit-learn>=1.3.0
+
+# Testing
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+
+# Code quality
+black>=23.0.0
+pylint>=2.17.0

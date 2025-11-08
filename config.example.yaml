@@ -1,15 +1,80 @@
-﻿twitter:
-  api_key: 'YOUR_TWITTER_API_KEY'
-  api_secret: 'YOUR_TWITTER_API_SECRET'
-  bearer_token: 'YOUR_TWITTER_BEARER_TOKEN'
+﻿# Configuration Template for Solana Investigation Toolkit
+# Copy this file to config.yaml and fill in your credentials
 
+# =============================================================================
+# TWITTER / X API CONFIGURATION
+# =============================================================================
+twitter:
+  api_key: "YOUR_TWITTER_API_KEY"
+  api_secret: "YOUR_TWITTER_API_SECRET"
+  bearer_token: "YOUR_TWITTER_BEARER_TOKEN"
+  access_token: "YOUR_TWITTER_ACCESS_TOKEN"
+  access_token_secret: "YOUR_TWITTER_ACCESS_TOKEN_SECRET"
+  
+  spaces:
+    enabled: true
+    keywords: ["solana", "wallet", "address", "transaction"]
+    poll_interval: 60
+
+# =============================================================================
+# TELEGRAM CONFIGURATION
+# =============================================================================
 telegram:
+  # Bot API (for notifications)
   bot:
-    bot_token: 'YOUR_TELEGRAM_BOT_TOKEN'
-    chat_id: 'YOUR_TELEGRAM_CHAT_ID'
+    bot_token: "YOUR_TELEGRAM_BOT_TOKEN"
+    chat_id: "YOUR_TELEGRAM_CHAT_ID"
+    
+    notifications:
+      transaction_alerts: true
+      status_updates: true
+      min_alert_value: 1.0
+      format: "markdown"
+  
+  # MTProto API (for monitoring/OSINT)
   mtproto:
     api_id: YOUR_API_ID
-    api_hash: 'YOUR_API_HASH'
+    api_hash: "YOUR_API_HASH"
+    session_name: "solana_investigator_session"
+    app_title: "Solana Investigation Toolkit"
+    short_name: "solana_inv"
 
+# =============================================================================
+# SOLANA CONFIGURATION
+# =============================================================================
 solana:
-  rpc_url: 'https://api.mainnet-beta.solana.com'
+  rpc_url: "https://api.mainnet-beta.solana.com"
+  timeout: 30
+  max_retries: 3
+  rate_limit: 10
+
+# =============================================================================
+# MONITORING CONFIGURATION
+# =============================================================================
+monitoring:
+  poll_interval: 60
+  watched_wallets: []
+  history_days: 30
+  auto_start: false
+
+# =============================================================================
+# SCAM DETECTION CONFIGURATION
+# =============================================================================
+scam_detection:
+  enabled: true
+  known_scams_db: "data/known_scams.json"
+  min_holder_concentration: 0.8
+  rapid_liquidity_drain: 0.5
+  pump_price_increase: 10.0
+  alert_on_critical: true
+  telegram_alerts: true
+
+# =============================================================================
+# LOGGING CONFIGURATION
+# =============================================================================
+logging:
+  level: "INFO"
+  file: "./logs/solana-investigator.log"
+  console:
+    enabled: true
+    colored: true

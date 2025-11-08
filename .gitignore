@@ -1,14 +1,60 @@
-﻿config.yaml
-*.session
+﻿# Sensitive configuration files
+config.yaml
+config.yml
 .env
 secrets.yaml
+credentials.json
+twitter_credentials.json
+telegram_config.yaml
+
+# Telegram sessions
+*.session
+*.session-journal
+solana_investigator_session.session
+
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
+*.so
 venv/
+env/
+ENV/
+*.egg-info/
+.Python
+build/
+dist/
+
+# Data and logs
 data/
 logs/
 *.log
 *.db
+*.sqlite
+*.sqlite3
+
+# Reports and outputs
 reports/*.pdf
+reports/*.html
+reports/temp/
 backups/
 cache/
+graphs/
+*.png
+*.svg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Temporary files
+temp/
+tmp/
+*.tmp
+*.temp
+*.bak
+*.backup
