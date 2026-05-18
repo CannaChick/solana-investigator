@@ -1,0 +1,105 @@
+{
+  "project": "Spray The Chain (STC)",
+  "asset": "Bear Witness Medallion",
+  "version": "1.0.0",
+  "generated": "2026-05-18",
+
+  "image_prompt": {
+    "primary": "A ceremonial medallion rendered in photorealistic 3D, depicting a battle-scarred grizzly bear rearing upright on its hind legs, right paw raised as if taking an oath, left paw clutching a glowing Solana blockchain ledger scroll unrolling downward. The bear's fur is traced with luminescent spray-paint graffiti glyphs — hash symbols, wallet address fragments, and chain-link sigils in vivid purple, electric teal, and acid gold — as if the on-chain record has been tattooed directly into the animal. The medallion disc is forged from oxidized dark bronze with a deep beveled edge, the rim engraved with the phrase BEAR WITNESS in bold condensed block letters with a cracked enamel patina. Behind the bear, a circular halo of Solana validator nodes pulses softly like a saint's aureole rendered in neon. The background of the disc is a micro-etched graffiti cityscape at night — high-contrast, almost illegible, full of layered tags and throwups barely visible under the bronze sheen. Lighting is dramatic: a single cold white spotlight from above throws the bear into sharp relief against the textured disc, rim-lit by the warm amber glow of the scroll. Coin tilt angle: 15 degrees from vertical, slight Dutch angle. Ultra-high detail, 8K render, macro numismatic photography style, depth of field focused on the bear's face and raised paw, shallow bokeh on the rim.",
+
+    "style_anchors": [
+      "dark fantasy numismatic CGI",
+      "Solana holographic iridescence",
+      "graffiti-meets-heraldry",
+      "neon noir street art",
+      "hyper-detailed bronze casting texture"
+    ],
+
+    "negative_prompt": "cartoon, flat design, minimalist, white background, low detail, plastic, toy, clip art, watermark, text overlay, blurry, overexposed, pastel colors",
+
+    "aspect_ratio": "1:1",
+    "resolution_target": "2048x2048",
+    "format": "PNG with alpha channel",
+
+    "color_palette": {
+      "primary": "#1A1A2E",
+      "accent_1": "#9945FF",
+      "accent_2": "#14F195",
+      "accent_3": "#F5A623",
+      "metal_base": "#3D2B1F",
+      "metal_highlight": "#C8A96E"
+    }
+  },
+
+  "seo": {
+    "title": "Bear Witness Medallion | Spray The Chain (STC) On-Chain Collectible",
+
+    "meta_description": "The Bear Witness Medallion is a limited Spray The Chain (STC) on-chain artifact — a dark-bronze grizzly-bear coin inscribed with Solana transaction glyphs, graffiti heraldry, and validator-node halos. Claim your witness. Prove you were there.",
+
+    "og_title": "Bear Witness Medallion — Spray The Chain",
+    "og_description": "Street art meets blockchain archaeology. The Bear Witness Medallion commemorates those who document, verify, and testify to on-chain truth. One medallion. One chain. Immutable record.",
+    "og_image_alt": "Bear Witness Medallion — dark bronze coin featuring a grizzly bear rearing upright, covered in glowing Solana graffiti glyphs, on a neon-noir blockchain background",
+
+    "twitter_card": "summary_large_image",
+    "twitter_title": "Bear Witness Medallion | STC",
+    "twitter_description": "The chain remembers. The bear stands witness. Limited STC medallion — on-chain, forever. #SprayTheChain #BearWitness #Solana #NFT",
+
+    "keywords": [
+      "Bear Witness Medallion",
+      "Spray The Chain",
+      "STC NFT",
+      "Solana collectible",
+      "on-chain medallion",
+      "blockchain graffiti art",
+      "Solana NFT badge",
+      "crypto medallion",
+      "grizzly bear NFT",
+      "street art blockchain",
+      "Solana witness token",
+      "STC on-chain artifact",
+      "NFT heraldry",
+      "Solana dark art",
+      "bear market NFT",
+      "on-chain evidence NFT",
+      "spray paint crypto art",
+      "Solana graffiti coin",
+      "witness to the chain",
+      "STC limited edition"
+    ],
+
+    "slug": "bear-witness-medallion-stc-solana",
+
+    "schema_org": {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Bear Witness Medallion",
+      "description": "A limited Spray The Chain on-chain medallion commemorating witnesses to Solana blockchain history. Dark bronze grizzly bear heraldry meets neon graffiti-chain aesthetics.",
+      "brand": {
+        "@type": "Brand",
+        "name": "Spray The Chain"
+      },
+      "category": "Digital Collectible / NFT",
+      "image": "bear-witness-medallion-2048x2048.png",
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "SOL",
+        "availability": "https://schema.org/LimitedAvailability"
+      }
+    }
+  },
+
+  "narrative_brief": {
+    "concept": "The Bear Witness Medallion is issued to those who stand their ground on-chain — investigators, witnesses, documentarians, and truth-keepers of the Solana ecosystem. The grizzly bear is the totem of unflinching observation: it does not flinch, it does not forget, and it does not lie. The spray-paint glyphs encode the chain itself into the animal's fur, making the witness and the record inseparable.",
+    "tone": "Fierce, sacred, street-level, immutable",
+    "audience": "Solana power users, on-chain investigators, DeFi forensics community, street-art-adjacent crypto collectors",
+    "rarity_tier": "Witness Class",
+    "edition_type": "Limited / Proof-of-Witness"
+  },
+
+  "agent_notes": {
+    "creative_director": "Lead motif — the oath-swearing bear as both heraldic animal and chain-native entity. Spray-paint glyphs replace traditional heraldic hatching, grounding the piece in STC's street-art DNA.",
+    "visual_agent": "Prioritize macro numismatic lighting over flat product-shot treatment. The coin should feel found, aged, powerful — not minted yesterday.",
+    "seo_agent": "Keywords anchor on both the collectible (medallion, badge, coin) and the thematic (witness, chain, on-chain, Solana). Title leads with the asset name for direct search capture.",
+    "narrative_agent": "The Proof-of-Witness framing differentiates this from generic PFP drops — it carries purpose and community identity for the STC investigator audience."
+  }
+}
